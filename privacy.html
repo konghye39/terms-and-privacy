@@ -1,57 +1,56 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>개인정보 처리방침 및 이용약관 / Privacy Policy & Terms</title>
+  <title>Privacy Policy &amp; Terms / 개인정보 처리방침 및 이용약관</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR&family=Noto+Sans&display=swap" rel="stylesheet" />
   <style>
     body { font-family: 'Noto Sans KR', 'Noto Sans', sans-serif; }
-    .hidden { display: none; }
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body class="bg-gray-50 text-gray-800 text-sm md:text-base">
   <main class="max-w-3xl mx-auto px-5 py-8 md:px-6 md:py-10 bg-white border border-gray-200 shadow rounded-lg leading-relaxed">
 
-    <div class="flex justify-end mb-4" role="tablist" aria-label="Language switcher">
-      <button id="btn-ko" class="px-3 py-1.5 text-xs md:text-sm font-semibold text-white bg-blue-600 rounded-l hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400" aria-pressed="true">한국어</button>
-      <button id="btn-en" class="px-3 py-1.5 text-xs md:text-sm font-semibold text-white bg-gray-600 rounded-r hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-400" aria-pressed="false">English</button>
+    <div class="flex justify-end mb-4" role="group" aria-label="Language / 언어">
+      <button id="btn-en" lang="en" aria-controls="content-en" aria-pressed="true" class="px-3 py-1.5 text-xs md:text-sm font-semibold text-white bg-blue-600 rounded-l focus:ring-2 focus:ring-blue-400">English</button>
+      <button id="btn-ko" lang="ko" aria-controls="content-ko" aria-pressed="false" class="px-3 py-1.5 text-xs md:text-sm font-semibold text-white bg-gray-600 rounded-r focus:ring-2 focus:ring-blue-400">한국어</button>
     </div>
 
-    <div id="content-ko" lang="ko">
+    <div id="content-ko" lang="ko" hidden>
       <h1 class="text-2xl md:text-3xl font-bold text-blue-800 mb-5 border-b pb-2">개인정보 처리방침 및 이용약관</h1>
-      <p class="mb-5 text-gray-700">본 애플리케이션은 회원가입/로그인 등 사용자가 직접 입력하는 개인정보를 수집하지 않습니다. 단, 앱 안정성 개선을 위해 Firebase Crashlytics를 통해 오류 통계(충돌 로그, 기기/OS 정보, 앱 버전 등 비식별 기술정보)가 자동 처리될 수 있습니다.</p>
+      <p class="mb-5 text-gray-700">이 방침과 약관은 이 페이지로 연결되는 각 앱에 적용됩니다. 앱에서 처리하는 정보는 이용하는 기능, 앱에 포함된 Google 서비스, 이용자의 개인정보 설정에 따라 달라집니다.</p>
 
       <section class="mb-6">
-        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">1. 수집하는 정보</h2>
+        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">1. 수집하는 정보와 이용 목적</h2>
         <ul class="list-disc pl-6 mt-2 space-y-1">
-          <li>직접 수집: 없음</li>
-          <li>자동 수집(오류 통계 목적): 충돌 로그, OS 버전, 기기 모델, 앱 버전 등 기술 정보</li>
+          <li><strong>Google AdMob.</strong> 앱이 광고를 요청하면 Google은 IP 주소, 기기 또는 광고 식별자, 광고 노출·클릭 정보를 받을 수 있습니다. Google은 이 정보를 광고 게재, 성과 측정, 부정행위 탐지에 사용합니다. 이용자의 설정과 동의 여부에 따라 맞춤 광고가 표시될 수 있습니다.</li>
+          <li><strong>Firebase Analytics(Firebase용 Google 애널리틱스).</strong> 이용 통계 수집이 활성화된 경우 Google은 앱 인스턴스 식별자, 기기·앱 정보, 앱 실행이나 화면 조회 같은 이용 이벤트를 받을 수 있습니다. 개발자는 집계된 보고서를 통해 어떤 기능이 사용되는지 파악하고 앱을 개선합니다.</li>
+          <li><strong>Firebase Crashlytics.</strong> 앱에 오류 보고 기능이 포함된 경우 Google은 충돌 로그, 오류 발생 시의 함수 호출 기록, 설치 식별자, 기기 모델, 운영체제 및 앱 버전을 받을 수 있습니다. 개발자는 오류 보고서를 분석해 원인을 찾고 앱의 안정성을 개선합니다.</li>
         </ul>
       </section>
 
       <section class="mb-6">
-        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">2. 이용 목적</h2>
-        <p>자동 처리되는 정보는 앱 충돌 원인 분석 및 안정성 개선(오류 통계) 목적으로만 사용됩니다.</p>
+        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">2. 외부 서비스</h2>
+        <p>위 정보는 해당 서비스가 활성화된 경우 Google에서 처리합니다. 자세한 내용은 <a class="underline" href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>과 <a class="underline" href="https://firebase.google.com/support/privacy?hl=ko">Firebase 개인정보 보호 안내</a>에서 확인할 수 있습니다.</p>
       </section>
 
       <section class="mb-6">
-        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">3. 외부 서비스</h2>
-        <ul class="list-disc pl-6 mt-2 space-y-1">
-          <li>Firebase Crashlytics (오류 통계 및 충돌 분석)</li>
-        </ul>
+        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">3. 개인정보 관련 선택</h2>
+        <p>앱에서 동의 화면이나 개인정보 설정을 제공하는 경우 해당 화면에서 광고 또는 이용 통계에 관한 선택을 확인하고 변경할 수 있습니다. 기기 설정에서도 광고 관련 권한을 관리할 수 있습니다.</p>
       </section>
 
       <section class="mb-6">
         <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">4. 보유 및 이용기간</h2>
-        <p>앱이 직접 개인정보를 보관하지 않으며, 오류 통계 데이터는 Firebase 정책에 따라 처리됩니다.</p>
+        <p>광고 데이터, 이용 이벤트, 오류 보고서의 보유 기간은 Google 서비스와 해당 서비스의 보관 설정에 따라 달라집니다.</p>
       </section>
 
       <section class="mb-6">
         <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">5. 이용약관</h2>
         <ul class="list-disc pl-6 mt-2 space-y-1">
-          <li>본 앱은 여행 일정 관리 기능을 제공합니다.</li>
+          <li>각 앱은 해당 앱의 스토어 소개 페이지에 안내된 기능을 제공합니다.</li>
           <li>사용자는 관련 법령과 본 약관을 준수해야 합니다.</li>
           <li>서비스는 기술적 사유로 일시 중단될 수 있습니다.</li>
           <li>약관 및 방침의 중요 변경 시 앱 내 공지로 안내합니다.</li>
@@ -66,42 +65,41 @@
         </ul>
       </section>
 
-      <p class="text-xs md:text-sm text-gray-500 mt-8 border-t pt-3">최종 수정일: 2026년 5월 2일</p>
+      <p class="text-xs md:text-sm text-gray-500 mt-8 border-t pt-3">최종 수정일: 2026년 12월 3일</p>
     </div>
 
-    <div id="content-en" class="hidden" lang="en" aria-hidden="true">
+    <div id="content-en" lang="en">
       <h1 class="text-2xl md:text-3xl font-bold text-blue-800 mb-5 border-b pb-2">Privacy Policy & Terms of Service</h1>
-      <p class="mb-5 text-gray-700">This app does not directly collect personal information entered by users (such as sign-up or login data). However, for app stability improvements, Firebase Crashlytics may automatically process error statistics (crash logs and non-identifying technical data such as device/OS/app version).</p>
+      <p class="mb-5 text-gray-700">This policy and these terms apply to each app that links to this page. The information an app processes depends on the features you use, the Google services the app includes, and your privacy choices.</p>
 
       <section class="mb-6">
-        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">1. Information Collected</h2>
+        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">1. Information Collected and How It Is Used</h2>
         <ul class="list-disc pl-6 mt-2 space-y-1">
-          <li>Direct collection: None</li>
-          <li>Automatic collection (error statistics only): crash logs, OS version, device model, app version, and similar technical data</li>
+          <li><strong>Google AdMob.</strong> When an app requests an ad, Google may receive your IP address, device or advertising identifiers, and information about ads you see or tap. Google uses this information to deliver ads, measure their performance, and detect fraud. Ads may be personalized depending on your settings and consent.</li>
+          <li><strong>Firebase Analytics (Google Analytics for Firebase).</strong> When analytics is enabled, Google may receive an app instance identifier, device and app information, and usage events such as opening the app or viewing a screen. We use aggregated reports to understand which features people use and improve the app.</li>
+          <li><strong>Firebase Crashlytics.</strong> If an app includes crash reporting, Google may receive crash logs, stack traces, installation identifiers, device model, OS version, and app version. We use crash reports to diagnose errors and improve stability.</li>
         </ul>
       </section>
 
       <section class="mb-6">
-        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">2. Purpose of Use</h2>
-        <p>Automatically processed data is used only for crash analysis and app stability improvement (error statistics).</p>
+        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">2. Third-Party Services</h2>
+        <p>The data listed above is processed by Google when the corresponding service is active. For details, see the <a class="underline" href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and <a class="underline" href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
       </section>
 
       <section class="mb-6">
-        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">3. Third-Party Service</h2>
-        <ul class="list-disc pl-6 mt-2 space-y-1">
-          <li>Firebase Crashlytics (error statistics and crash analysis)</li>
-        </ul>
+        <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">3. Privacy Choices</h2>
+        <p>Where an app offers a consent prompt or privacy settings, you can use them to review your advertising or analytics choices. You can also manage advertising permissions in your device settings.</p>
       </section>
 
       <section class="mb-6">
         <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">4. Retention</h2>
-        <p>The app does not directly store personal information. Error statistics data is handled according to Firebase policies.</p>
+        <p>Retention periods for advertising data, analytics events, and crash reports depend on the Google service and its retention settings.</p>
       </section>
 
       <section class="mb-6">
         <h2 class="text-lg md:text-xl font-semibold text-gray-700 mb-2">5. Terms of Service</h2>
         <ul class="list-disc pl-6 mt-2 space-y-1">
-          <li>This app provides travel schedule management features.</li>
+          <li>Each app provides the features described in its app store listing.</li>
           <li>Users must comply with applicable laws and these terms.</li>
           <li>Service may be temporarily suspended for technical reasons.</li>
           <li>Material changes to these terms or policy will be announced in-app.</li>
@@ -116,35 +114,24 @@
         </ul>
       </section>
 
-      <p class="text-xs md:text-sm text-gray-500 mt-8 border-t pt-3">Last updated: May 2, 2026</p>
+      <p class="text-xs md:text-sm text-gray-500 mt-8 border-t pt-3">Last updated: December 3, 2026</p>
     </div>
   </main>
 
   <script>
-    const btnKo = document.getElementById('btn-ko');
-    const btnEn = document.getElementById('btn-en');
-    const contentKo = document.getElementById('content-ko');
-    const contentEn = document.getElementById('content-en');
-
-    btnKo.addEventListener('click', () => {
-      contentKo.classList.remove('hidden');
-      contentEn.classList.add('hidden');
-      contentEn.setAttribute('aria-hidden', 'true');
-      btnKo.classList.replace('bg-gray-600', 'bg-blue-600');
-      btnEn.classList.replace('bg-blue-600', 'bg-gray-600');
-      btnKo.setAttribute('aria-pressed', 'true');
-      btnEn.setAttribute('aria-pressed', 'false');
-    });
-
-    btnEn.addEventListener('click', () => {
-      contentKo.classList.add('hidden');
-      contentEn.classList.remove('hidden');
-      contentEn.setAttribute('aria-hidden', 'false');
-      btnEn.classList.replace('bg-gray-600', 'bg-blue-600');
-      btnKo.classList.replace('bg-blue-600', 'bg-gray-600');
-      btnEn.setAttribute('aria-pressed', 'true');
-      btnKo.setAttribute('aria-pressed', 'false');
-    });
+    const buttons = document.querySelectorAll('button[aria-controls]');
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        document.documentElement.lang = button.lang;
+        for (const option of buttons) {
+          const selected = option === button;
+          document.getElementById(option.getAttribute('aria-controls')).hidden = !selected;
+          option.setAttribute('aria-pressed', String(selected));
+          option.classList.toggle('bg-blue-600', selected);
+          option.classList.toggle('bg-gray-600', !selected);
+        }
+      });
+    }
   </script>
 </body>
 </html>
