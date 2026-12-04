@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "mkdir -p dist && cp privacy.html terms.html dist/ && cp privacy.html dist/index.html",
+  "buildCommand": "mkdir -p dist && cp privacy.html terms.html app-ads.txt dist/ && cp privacy.html dist/index.html",
   "outputDirectory": "dist"
 }
